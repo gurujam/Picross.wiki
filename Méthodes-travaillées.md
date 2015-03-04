@@ -1,0 +1,1 @@
+Je me suis lancé dans les méthodes de vérification d'un picross résolu --Charles
